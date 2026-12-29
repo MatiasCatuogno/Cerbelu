@@ -1,0 +1,21 @@
+{
+ "version": "1.0.0",
+ "name": "cerbelu",
+ "author": "Prefic S.R.L",
+ "description": "Fabricante de losas de hormigón premoldeadas, para techos y entrepisos, contamos con más de 30 años de trayectoria. Losas con cielorraso terminado con núcleo de poliestireno, listas para pintar",
+ "license": "ISC",
+ "main": "index.js",
+ "keywords": [
+  "losa",
+  "viguetas",
+  "vigas",
+  "vigueton",
+  "hormigón premoldeado",
+  "cervelu",
+  "losa cervelu",
+  "losetas"
+ ],
+ "scripts": {
+  "test": "echo \"Error: no test specified\" && exit 1"
+ }
+}
